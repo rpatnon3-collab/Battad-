@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* BACKGROUND */
+.parallax-bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, #2e004c, #0a0012);
+  z-index: -3;
+}
+
+/* SILHOUETTE */
+.silhouette {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url("https://i.ibb.co/W5yVwDg/silhouette.png") no-repeat center;
+  background-size: cover;
+  opacity: 0.15;
+  z-index: -2;
+}
+
+/* PARTICLES */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+/* PROFILE TOP */
+.profile-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-top img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: 2px solid red;
+  object-fit: cover;
+  box-shadow: 0 0 15px red;
+  transition: 0.4s;
+}
+
+.profile-top img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px red, 0 0 45px purple;
+}
+
+.profile-top h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* NAV LINKS */
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  opacity: 0.8;
+}
+
+nav a.active {
+  opacity: 1;
+  font-weight: bold;
+}
+
+/* HERO + PANEL */
+.hero, .panel {
+  width: 70%;
+  margin: 120px auto;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  text-align: center;
+}
+
+/* NEON BORDER */
+.neon-border {
+  border: 2px solid transparent;
+  animation: neon 2s infinite alternate;
+}
+
+@keyframes neon {
+  from { box-shadow: 0 0 15px red; }
+  to { box-shadow: 0 0 30px purple; }
+}
+
+/* BUTTON */
+.cta-btn {
+  padding: 12px 30px;
+  background: red;
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* HOVER GLOW */
+.glow:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px red, 0 0 50px purple;
+}
+
+/* PROJECT BOX */
+.project-box {
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.08);
+}
+
+/* SKILL BAR */
+.skill-bar {
+  width: 100%;
+  height: 12px;
+  border-radius: 8px;
+  background: #1a001e;
+  margin-bottom: 16px;
+}
+
+.skill-bar span {
+  display: block;
+  height: 100%;
+  background: red;
+  border-radius: 8px;
+}
+
+/* SCROLL EFFECT */
+.hidden {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 1s;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
